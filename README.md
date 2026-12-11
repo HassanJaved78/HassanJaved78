@@ -2,7 +2,7 @@
 
 ## 💫 About Me
 
-I'm a Software Engineer and a recent Software Engineering graduate from HITEC University with a **CGPA of 3.89/4.00**. I specialize in full-stack web development, particularly the MERN stack, and enjoy building scalable, secure, and user-focused applications.
+I'm a Software Engineer and a recent Software Engineering graduate with a **CGPA of 3.89/4.00**. I specialize in full-stack web development, particularly the MERN stack, and enjoy building scalable, secure, and user-focused applications.
 
 My experience spans frontend and backend development, RESTful APIs, database design, cloud deployment, and AI integration. I work with technologies such as React.js, Node.js, Express.js, MongoDB, PostgreSQL, Python, Java, and AWS.
 
